@@ -1,4 +1,4 @@
-## A place where VEEB shares some things
+## VEEB things
 
 More info:
 
