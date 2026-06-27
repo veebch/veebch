@@ -1,5 +1,4 @@
-## VEEB things
-
+## VEEB
 More info:
 
 - [Website](https://veeb.ch/projects) 
